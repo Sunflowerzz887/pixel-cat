@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>💗 Valentine?</title>
+
+  <!-- Pixel font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Heart Background -->
+  <div class="bg"></div>
+  <div class="bg-parallax"></div>
+
+  <!-- Pixel Window -->
+  <div class="window">
+    <img class="envelope" src="envelope.png" alt="envelope" />
+
+    <img id="cat" src="cat_heart.gif" alt="pixel cat" />
+
+    <p id="question" class="question-text">
+      Will you be my Valentine?
+    </p>
+
+    <div class="buttons">
+      <img id="yesBtn" src="yes.png" alt="yes button" />
+      <img id="noBtn" src="no.png" alt="no button" />
+    </div>
+
+    <p id="loveMessage" class="hidden">
+      Thanks for being my Valentine 💗<br />
+      I love you so much 🐾
+    </p>
+  </div>
+
+  <!-- Confetti on top of everything -->
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
